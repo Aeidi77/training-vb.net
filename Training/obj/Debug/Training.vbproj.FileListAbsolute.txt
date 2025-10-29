@@ -1,0 +1,16 @@
+C:\AEIDI\Training\Training\bin\Debug\Training.exe.config
+C:\AEIDI\Training\Training\bin\Debug\Training.exe
+C:\AEIDI\Training\Training\bin\Debug\Training.pdb
+C:\AEIDI\Training\Training\bin\Debug\Training.xml
+C:\AEIDI\Training\Training\obj\Debug\Training.vbproj.AssemblyReference.cache
+C:\AEIDI\Training\Training\obj\Debug\Training.Form1.resources
+C:\AEIDI\Training\Training\obj\Debug\Training.Resources.resources
+C:\AEIDI\Training\Training\obj\Debug\Training.vbproj.GenerateResource.cache
+C:\AEIDI\Training\Training\obj\Debug\Training.vbproj.CoreCompileInputs.cache
+C:\AEIDI\Training\Training\obj\Debug\Training.exe
+C:\AEIDI\Training\Training\obj\Debug\Training.xml
+C:\AEIDI\Training\Training\obj\Debug\Training.pdb
+C:\AEIDI\Training\Training\obj\Debug\Training.exe.config
+C:\AEIDI\Training\Training\bin\Debug\MySql.Data.dll
+C:\AEIDI\Training\Training\bin\Debug\MySql.Data.xml
+C:\AEIDI\Training\Training\obj\Debug\Training.vbproj.Up2Date

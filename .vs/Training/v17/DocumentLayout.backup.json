@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\AEIDI\\Training\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF4F38AA-7E8E-48B2-8AC3-A82942DB59D2}|Training\\Training.vbproj|c:\\aeidi\\training\\training\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DF4F38AA-7E8E-48B2-8AC3-A82942DB59D2}|Training\\Training.vbproj|solutionrelative:training\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF4F38AA-7E8E-48B2-8AC3-A82942DB59D2}|Training\\Training.vbproj|c:\\aeidi\\training\\training\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DF4F38AA-7E8E-48B2-8AC3-A82942DB59D2}|Training\\Training.vbproj|solutionrelative:training\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF4F38AA-7E8E-48B2-8AC3-A82942DB59D2}|Training\\Training.vbproj|c:\\aeidi\\training\\training\\mdkoneksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DF4F38AA-7E8E-48B2-8AC3-A82942DB59D2}|Training\\Training.vbproj|solutionrelative:training\\mdkoneksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MdKoneksi.vb",
+              "DocumentMoniker": "C:\\AEIDI\\Training\\Training\\MdKoneksi.vb",
+              "RelativeDocumentMoniker": "Training\\MdKoneksi.vb",
+              "ToolTip": "C:\\AEIDI\\Training\\Training\\MdKoneksi.vb",
+              "RelativeToolTip": "Training\\MdKoneksi.vb",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T21:14:00.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\AEIDI\\Training\\Training\\Form1.vb",
+              "RelativeDocumentMoniker": "Training\\Form1.vb",
+              "ToolTip": "C:\\AEIDI\\Training\\Training\\Form1.vb",
+              "RelativeToolTip": "Training\\Form1.vb",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAwHsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T19:31:05.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\AEIDI\\Training\\Training\\Form1.vb",
+              "RelativeDocumentMoniker": "Training\\Form1.vb",
+              "ToolTip": "C:\\AEIDI\\Training\\Training\\Form1.vb [Design]",
+              "RelativeToolTip": "Training\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T18:51:17.884Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
